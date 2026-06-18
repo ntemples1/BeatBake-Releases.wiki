@@ -1,0 +1,82 @@
+# BeatBake
+
+BeatBake is a macOS drum-notation app for building grooves, teaching materials, and printable practice worksheets. It is designed for drummers, drum teachers, and students who need a fast way to write clear drum notation without wrestling with a full notation package.
+
+## Download BeatBake
+
+The latest public release will be available here:
+
+[Download BeatBake for Mac](https://github.com/ntemples1/BeatBake-Releases/releases/latest/download/BeatBake.dmg)
+
+BeatBake includes a free 7-day trial. After the trial, saving work, printing, and MIDI Out require a licence.
+
+## What BeatBake Is For
+
+BeatBake helps you:
+
+- Build drum grooves quickly on a grid.
+- See the groove as proper drum notation.
+- Make printable worksheet pages for students.
+- Save and reuse groove presets.
+- Create one-bar or multi-bar practice patterns.
+- Play grooves back with internal sounds, click, count-in, and MIDI Out.
+- Export or print notation and worksheets as PDFs.
+
+The app is especially useful for drum lessons: you can build an exercise, print it on a worksheet, and hand it to a student in the same session.
+
+## Groove Builder
+
+The main grid lets you:
+
+- Place notes on any drum voice for any subdivision.
+- Switch between time signatures.
+- Add ghost notes, accents, or flams.
+- Work across multiple bars.
+
+## Worksheet Builder
+
+The worksheet tool lets you:
+
+- Collect exercises onto a single printable page.
+- Add a title and student name field.
+- Replace a specific exercise number if you spot a mistake.
+- Reorder exercises.
+- Set how many times each exercise loops during playback.
+- Print one exercise per line or two exercises per line.
+- Each worksheet can contain up to 10 exercises.
+
+## Playback And Practice
+
+BeatBake includes:
+
+- Internal drum sounds.
+- Click/metronome.
+- Count-in.
+- Tempo control.
+- Full-groove playback.
+- Single-bar loop or play-once practice.
+- MIDI Out for sending the groove to external software or instruments.
+
+The top control bar can be collapsed when you need more room for note input on a smaller screen.
+
+## Licensing
+
+BeatBake can be downloaded and tried for free for 7 days. After the trial, a licence is required for:
+
+- Saving work.
+- Printing.
+- MIDI Out.
+
+You can still open the app and explore the interface without a licence, but the main teaching/export features need activation after the trial.
+
+## Updates
+
+BeatBake uses Sparkle for app updates. When an update is available, BeatBake can check for it and guide you through installing the new version.
+
+## Support
+
+For questions, bug reports, or feature requests, use the BeatBake release repo:
+
+[BeatBake Releases on GitHub](https://github.com/ntemples1/BeatBake-Releases)
+
+If you are a drum teacher using BeatBake in lessons, feedback about workflow and teaching use cases is especially welcome.
