@@ -36,6 +36,10 @@ The top controls handle timing and playback:
 The top control bar can be collapsed if you need more screen space for note
 input.
 
+BeatBake is usable at about `1100 x 720`, but `1280 x 800` or larger is
+recommended for a more comfortable editing layout. On smaller screens, collapse
+the top controls when entering notes.
+
 ### Groove Name
 
 The Groove name is used when saving and printing, so clear names help later.

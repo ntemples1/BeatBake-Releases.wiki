@@ -21,6 +21,21 @@ and MIDI Out require a licence.
 - Mac version available first.
 - iPad version coming soon.
 
+## Display And Window Size
+
+BeatBake is usable at a minimum window size of about `1100 x 720`, but the app is
+more comfortable at `1280 x 800` or larger.
+
+Recommended:
+
+- `1280 x 800` or larger for general laptop use.
+- `1440 x 900` or larger for a roomier editing and worksheet-building layout.
+- Collapse the top control bar when working on smaller screens.
+
+Printing uses the macOS system print dialog, which can feel large on the minimum
+window size. This is normal system behaviour; the print controls should still be
+usable, but printing is more comfortable at `1280 x 800` or larger.
+
 ## What BeatBake Is For
 
 BeatBake helps you:
