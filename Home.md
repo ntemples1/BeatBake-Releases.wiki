@@ -18,7 +18,8 @@ and MIDI Out require a licence.
 ## System Requirements
 
 - macOS 14 or later.
-- Mac only for now.
+- Mac version available first.
+- iPad version coming soon.
 
 ## What BeatBake Is For
 
@@ -44,6 +45,17 @@ it, print it on a worksheet, and hand it to a student in the same session.
 5. Use the notation panel to check how it reads.
 6. Save the groove or add it to a worksheet.
 7. Print the score or worksheet when it is ready.
+
+## Help Pages
+
+- [Getting Started](Getting-Started)
+- [Groove Builder](Groove-Builder)
+- [Worksheets](Worksheets)
+- [Playback and MIDI](Playback-and-MIDI)
+- [Saving, Printing, and Backups](Saving-Printing-and-Backups)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
+- [Troubleshooting](Troubleshooting)
+- [Trial and Licence](Trial-and-Licence)
 
 ## Groove Builder
 
