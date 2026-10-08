@@ -15,6 +15,9 @@ turning them into readable notation or teaching worksheets.
 
 The notation at the top updates as you build.
 
+To chart a whole song instead of a short groove, click **Chart Builder** above the
+notation. See [Song Chart Builder](Song-Chart-Builder).
+
 ## Main Areas
 
 ### Transport and Playback Controls

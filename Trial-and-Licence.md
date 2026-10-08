@@ -6,7 +6,10 @@ After the trial ends, a licence is required for:
 
 - Saving work.
 - Printing.
+- Exporting to Sibelius or MuseScore.
 - MIDI Out.
+
+Importing from Sibelius or MuseScore stays free, like opening a file.
 
 Everything else remains available to explore, and Back Up All Data always works.
 

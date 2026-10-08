@@ -21,9 +21,17 @@ Use worksheets for:
 - Play: plays each exercise for the chosen repeat count.
 - Finish: finishes the current exercise and stops before moving on.
 - Duplicate: copies an existing worksheet exercise.
-- Rename: double-click worksheet or exercise titles in the Library.
-- Reorder: drag or use up/down buttons.
+- Edit on the grid: double-click an exercise, or right-click > Edit on Grid. The
+  exercise opens in the grid with a banner above it, every change is saved
+  straight into that exercise, and **Done** ends editing.
+- Rename: click the pencil next to an exercise's name, or right-click > Rename
+  Exercise. Replacing an exercise keeps its name and only updates the notation.
+  You can also rename worksheets in the Library.
+- Reorder: drag an exercise card and let go at the blue line, or use the up/down
+  buttons. Escape cancels a drag.
 - Print: prints the worksheet or saves it as a PDF.
+- Export: sends the worksheet to Sibelius, MuseScore, Dorico or Finale, each
+  exercise on its own line. See [Sibelius and MuseScore](Sibelius-and-MuseScore).
 
 Each worksheet can contain up to 10 exercises.
 
@@ -36,6 +44,17 @@ Worksheets can print in two layouts:
   width of the page.
 
 The print layout choice is saved with the worksheet.
+
+Worksheets print on exactly the pages they need, with no blank page at the end,
+and the exercises are centred with equal left and right margins.
+
+## Stickings On The Page
+
+The **Stickings** button prints the R/L stickings on the worksheet (on by
+default). Turn it off for a cleaner page. Worksheets without stickings print the
+same either way. When stickings are printed, the staves move down a little so the
+R/L row has room and never touches an open or closed hi-hat mark or an accent.
+The setting is saved with the worksheet.
 
 ## Worksheet Playback
 

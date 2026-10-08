@@ -22,6 +22,21 @@ Saved grooves include:
 - Count-in settings.
 - Playback range.
 
+## Song Charts
+
+Song charts save as `.beatbakechart` files (see
+[Song Chart Builder](Song-Chart-Builder)). Their beats are stored inside the
+chart, so changing a library groove later won't change a saved chart.
+
+## If Your Library Can't Be Read
+
+If BeatBake can't read your saved library in full when it starts, it first copies
+the original file aside (named `groove-state.unreadable-` and the date, never
+replacing an earlier copy), then opens everything it can read and skips only what
+it can't. A message explains this and offers Show in Finder. Your original file is
+never overwritten. If a safety copy can't be made, saving stays off for that
+session.
+
 ## Presets
 
 Presets let you save reusable grooves inside BeatBake.
@@ -57,6 +72,13 @@ never be locked away from your own work.
 Use Print to print the score or save it as a PDF from the macOS print dialog.
 
 The printed score uses the groove name as the title.
+
+Worksheets and song charts print from their own Print buttons. Worksheets use as
+many pages as they need with no blank page at the end, and song charts continue
+onto further A4 pages automatically.
+
+To keep editing in another notation program, use the Export options instead (see
+[Sibelius and MuseScore](Sibelius-and-MuseScore)).
 
 For best results:
 

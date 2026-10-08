@@ -44,3 +44,23 @@ stems, and spacing are interpreted to make the groove readable as drum notation.
 
 That means the build you are running does not have Sparkle update credentials
 configured. Download the latest public release from the BeatBake Releases page.
+
+## Sibelius Or MuseScore Won't Open An Exported File
+
+Open it with File > Open in Sibelius or MuseScore (double-clicking may open
+another app). The file ends in `.musicxml`. If the page looks the wrong size in
+Sibelius, change "Use page and staff size from MusicXML file" in its import window.
+
+## BeatBake Says A MusicXML File Can't Be Imported
+
+The message says why. The usual reasons are that the file has no drum (percussion)
+part, that it is in a time signature BeatBake doesn't offer, or that it wasn't
+saved as MusicXML. In Sibelius or MuseScore use File > Export > MusicXML and import
+that file. A groove import takes the first four bars with music in them; use the
+Song Chart Builder to bring in a whole song.
+
+## BeatBake Opened And Said My Library Couldn't Be Read
+
+BeatBake kept a copy of the original file next to it and opened everything it could
+read. See [Saving, Printing, and Backups](Saving-Printing-and-Backups). Nothing was
+overwritten.
